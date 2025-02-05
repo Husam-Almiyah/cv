@@ -1,10 +1,10 @@
-const CACHE_NAME = 'muath-resume-cache-v1';
+const CACHE_NAME = 'husam-resume-cache-v1';
 const urlsToCache = [
     '/',
     '/index.html',
     './icons/icon-192x192.png',
     './icons/icon-512x512.png',
-    'https://docs.google.com/document/d/16trp7NDznynAbLOrosEajkBLoy-CSdJoGr5JeJUtWWM/pub?embedded=true'
+    'https://docs.google.com/document/d/e/2PACX-1vS7FJclNqzgTQtNW-GuriEHSPG85iZ2lJIaP9PurT_2MdURE9ajWuQaXrAgeXlXri8bQqu-ouoC4OHB/pub?embedded=true'
 ];
 
 self.addEventListener('install', event => {
